@@ -1,3 +1,11 @@
+# randomGaussian 0.9.5
+
+## Patch
+
+- `.RandomGaussianEigen()` uses the symmetric square root of the covariance matrix, `Z %*% (V %*% (t(V) * sqrt(d)))`.
+  The draws no longer depend on the signs of the eigenvectors, which are arbitrary and can change with the number of BLAS threads.
+  `RandomGaussian(decomposition = "eigen")` gives other draws than before for the same seed, from the same distribution.
+
 # randomGaussian 0.9.4
 
 ## Patch
