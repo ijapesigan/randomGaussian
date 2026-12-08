@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">randomGaussian</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.9.4</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.9.5</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -34,6 +34,14 @@
       <small>Source: <a href="https://github.com/ijapesigan/randomGaussian/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="0.9.5" id="randomgaussian-095">randomGaussian 0.9.5<a class="anchor" aria-label="anchor" href="#randomgaussian-095"></a></h2>
+<div class="section level3">
+<h3 id="patch-0-9-5">Patch<a class="anchor" aria-label="anchor" href="#patch-0-9-5"></a></h3>
+<ul><li>
+<code>.RandomGaussianEigen()</code> uses the symmetric square root of the covariance matrix, <code>Z %*% (V %*% (t(V) * sqrt(d)))</code>. The draws no longer depend on the signs of the eigenvectors, which are arbitrary and can change with the number of BLAS threads. <code>RandomGaussian(decomposition = "eigen")</code> gives other draws than before for the same seed, from the same distribution.</li>
+</ul></div>
+</div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.9.4" id="randomgaussian-094">randomGaussian 0.9.4<a class="anchor" aria-label="anchor" href="#randomgaussian-094"></a></h2>
 <div class="section level3">
