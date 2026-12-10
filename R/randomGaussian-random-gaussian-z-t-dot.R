@@ -12,8 +12,10 @@
 #' @family Random Gaussian Functions
 #' @keywords randomGaussian random z internal
 #' @noRd
-.RandomGaussianZT <- function(n,
-                              k) {
+.RandomGaussianZT <- function(
+  n,
+  k
+) {
   matrix(
     data = stats::rnorm(
       n = n * k

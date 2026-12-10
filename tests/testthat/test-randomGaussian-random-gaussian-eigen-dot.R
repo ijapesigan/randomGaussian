@@ -1,8 +1,7 @@
 ## ---- test-randomGaussian-random-gaussian-eigen-dot
 lapply(
   X = 1:3,
-  FUN = function(k,
-                 text) {
+  FUN = function(k, text) {
     testthat::skip_on_cran()
     message(text)
     sigma <- stats::toeplitz(x = (k:1) / k)

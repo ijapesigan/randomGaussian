@@ -15,7 +15,9 @@
 #' @family Random Gaussian Functions
 #' @keywords randomGaussian random cholesky internal
 #' @noRd
-.RandomGaussianCholT <- function(Z,
-                                 chol) {
+.RandomGaussianCholT <- function(
+  Z,
+  chol
+) {
   chol %*% Z
 }
