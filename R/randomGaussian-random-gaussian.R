@@ -42,10 +42,12 @@
 #' @family Random Gaussian Functions
 #' @keywords randomGaussian random
 #' @export
-RandomGaussian <- function(n,
-                           Sigma,
-                           mu = NULL,
-                           decomposition = "chol") {
+RandomGaussian <- function(
+  n,
+  Sigma,
+  mu = NULL,
+  decomposition = "chol"
+) {
   .CheckRandomGaussian(
     n = n,
     Sigma = Sigma,

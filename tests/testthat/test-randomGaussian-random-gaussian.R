@@ -1,23 +1,14 @@
 ## ---- test-randomGaussian-random-gaussian
 lapply(
   X = seq_len(length.out = 3),
-  FUN = function(k,
-                 n,
-                 tol,
-                 text) {
+  FUN = function(k, n, tol, text) {
     testthat::skip_on_cran()
     message(text)
     sigma <- stats::toeplitz(x = (k:1) / k)
     mu <- seq_len(length.out = k) / 2
     lapply(
       X = c("chol", "eigen", "svd"),
-      FUN = function(decomposition,
-                     k,
-                     n,
-                     tol,
-                     sigma,
-                     mu,
-                     text) {
+      FUN = function(decomposition, k, n, tol, sigma, mu, text) {
         set.seed(seed = 42)
         x <- RandomGaussian(
           n = n,
@@ -84,8 +75,7 @@ lapply(
 
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
     testthat::test_that(

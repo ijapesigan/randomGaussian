@@ -21,10 +21,12 @@
 #' @family Random Gaussian Functions
 #' @keywords randomGaussian random internal
 #' @noRd
-.CheckRandomGaussian <- function(n,
-                                 Sigma,
-                                 mu,
-                                 decomposition) {
+.CheckRandomGaussian <- function(
+  n,
+  Sigma,
+  mu,
+  decomposition
+) {
   if (
     !is.numeric(x = n) || length(x = n) != 1 || is.na(x = n) ||
       n < 1 || n %% 1 != 0

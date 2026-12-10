@@ -15,7 +15,9 @@
 #' @family Random Gaussian Functions
 #' @keywords randomGaussian random location internal
 #' @noRd
-.LocationT <- function(X,
-                       location) {
+.LocationT <- function(
+  X,
+  location
+) {
   X + location
 }

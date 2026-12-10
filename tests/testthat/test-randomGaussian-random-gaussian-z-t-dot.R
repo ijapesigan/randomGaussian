@@ -1,8 +1,7 @@
 ## ---- test-randomGaussian-random-gaussian-z-t-dot
 lapply(
   X = 1:2,
-  FUN = function(k,
-                 text) {
+  FUN = function(k, text) {
     testthat::skip_on_cran()
     message(text)
     testthat::test_that(
